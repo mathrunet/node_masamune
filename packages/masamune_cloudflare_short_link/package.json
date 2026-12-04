@@ -24,7 +24,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mathrunet/node_masamune.git"
+    "url": "git+https://github.com/mathrunet/node_masamune.git",
+    "directory": "packages/masamune_cloudflare_short_link"
   },
   "keywords": [
     "masamune",
@@ -41,7 +42,7 @@
   "bugs": {
     "url": "https://github.com/mathrunet/node_masamune/issues"
   },
-  "homepage": "https://github.com/mathrunet/node_masamune#readme",
+  "homepage": "https://github.com/mathrunet/node_masamune/tree/main/packages/masamune_cloudflare_short_link#readme",
   "dependencies": {
     "@mathrunet/masamune": "^3.11.0",
     "@mathrunet/masamune_cloudflare": "^3.7.0",
