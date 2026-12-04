@@ -1,6 +1,6 @@
 {
   "name": "@mathrunet/masamune_cloudflare_short_link",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "Masamune framework package plugin for short links with campaign parameters (UTM) on Cloudflare Workers and KV.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

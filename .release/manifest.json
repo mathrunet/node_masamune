@@ -156,6 +156,18 @@
     "@mathrunet/masamune_cloudflare_send_mail": {
       "version": "3.1.2",
       "sourceSha": "cee6adbc327c5f4c727b7c7f5e08c49730537245"
+    },
+    "@mathrunet/masamune_cloudflare_firestore": {
+      "version": "3.1.1",
+      "sourceSha": "492f4d2881bf85df69d87b193279ca10da13116b"
+    },
+    "@mathrunet/masamune_cloudflare_short_link": {
+      "version": "3.1.1",
+      "sourceSha": "492f4d2881bf85df69d87b193279ca10da13116b"
+    },
+    "@mathrunet/masamune_cloudflare_storage_firebase": {
+      "version": "3.1.1",
+      "sourceSha": "492f4d2881bf85df69d87b193279ca10da13116b"
     }
   }
 }
